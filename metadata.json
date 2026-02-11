@@ -1,0 +1,7 @@
+{
+  "name": "GeoPulse OSINT Tracker",
+  "description": "A sophisticated open-source intelligence dashboard for phone number identification and geographical mapping using Gemini's advanced grounding capabilities.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
